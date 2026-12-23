@@ -1,5 +1,7 @@
 # de-robotize-en
 
+![de-robotize-en: English writing skill and mtlint](assets/banners/banner-stack.svg)
+
 An English writing and editing skill for reducing common AI-writing patterns while preserving meaning, the user's voice, and task-specific constraints. The package includes `mtlint`, a command-line linter for a limited set of mechanical checks.
 
 ## Contents
